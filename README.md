@@ -2,7 +2,10 @@
 <tr>
 <td width="60%" valign="top">
 
-# 👋 Hi, I'm **Yessin Rezgui**
+# 👋 Hi, I'm **Yessin Rezgui** 
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=0E75B6&width=500&lines=Full+Stack+Developer;Angular+%2B+Spring+Boot+Engineer;CI%2FCD+%26+DevOps+Enthusiast;Building+Scalable+Cloud-Native+Apps" />
+</p>
 
 ### 🚀 Full Stack Developer
 
