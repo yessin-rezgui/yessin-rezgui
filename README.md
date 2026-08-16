@@ -1,8 +1,4 @@
-Yes. I checked your current README content, and I would make it **much more HR-focused**: a professional coding GIF at the top, a clear Full Stack + CI/CD identity, fewer random technologies, stronger project section, and clean visual hierarchy. Your current README already contains your Angular/Spring Boot/CI/CD positioning and FabricaErp project, so I kept those as the foundation. 
-
-Here is a **complete replacement README** you can paste into your GitHub profile:
-
-<div align="center">
+<div align="left">
 
 <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="420">
 
