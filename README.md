@@ -156,30 +156,6 @@ I'm interested in collaborating on:
 
 ### ☁️ Cloud & DevOps Engineering
 
-```text
-AWS
- │
- ├── Cloud Architecture
- ├── EC2
- ├── S3
- ├── IAM
- └── Deployment
-       │
-       ▼
-Docker
-       │
-       ▼
-CI/CD
-       │
-       ▼
-GitHub Actions
-       │
-       ▼
-Kubernetes
-       │
-       ▼
-Cloud-Native Applications 🚀
-```
 
 I'm continuously improving my knowledge of:
 
@@ -321,75 +297,12 @@ Distributed ticketing platform designed to handle seat selection, booking and re
 
 One of my main interests is automating the software delivery lifecycle.
 
-```text
-        👨‍💻 Developer
-             │
-             ▼
-        Git / GitHub
-             │
-             ▼
-      GitHub Actions
-             │
-       ┌─────┴─────┐
-       ▼           ▼
-     Build        Test
-       │           │
-       └─────┬─────┘
-             ▼
-       Docker Build
-             │
-             ▼
-     Container Registry
-             │
-             ▼
-        Deployment
-             │
-       ┌─────┴─────┐
-       ▼           ▼
-     Docker     Kubernetes
-       │           │
-       └─────┬─────┘
-             ▼
-          ☁️ Cloud
-```
-
 ---
 
 ## 🏗️ Architecture
 
 I enjoy working with architectures that are **scalable, maintainable and production-ready**.
 
-```text
-                    🌐 Angular
-                        │
-                        ▼
-                  API Gateway
-                        │
-          ┌─────────────┼─────────────┐
-          ▼             ▼             ▼
-       Auth          User          Business
-      Service       Service        Services
-          │             │             │
-          └─────────────┼─────────────┘
-                        ▼
-                 Spring Boot
-                        │
-              ┌─────────┴─────────┐
-              ▼                   ▼
-         PostgreSQL            MongoDB
-                        │
-                        ▼
-                     Kafka
-                        │
-                        ▼
-                    Docker
-                        │
-                        ▼
-                  Kubernetes
-                        │
-                        ▼
-                    ☁️ AWS
-```
 
 ---
 
