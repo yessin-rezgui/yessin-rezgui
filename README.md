@@ -1,18 +1,56 @@
-<div align="left">
-
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="420">
+<table>
+<tr>
+<td width="60%" valign="top">
 
 # 👋 Hi, I'm **Yessin Rezgui**
 
-### 🚀 Full Stack Developer | Angular • Spring Boot • Java • CI/CD • DevOps
+### 🚀 Full Stack Developer
+
+**Angular • Spring Boot • Java • CI/CD • DevOps**
+
+I build **modern, scalable, and production-ready applications**, from frontend interfaces to backend services and automated deployment pipelines.
+
+💻 **Full Stack Development**
+🅰️ Angular & TypeScript
+☕ Java & Spring Boot
+🧩 Microservices & REST APIs
+🐳 Docker & CI/CD
+☁️ Cloud & DevOps Engineering
 
 **Building scalable applications. Automating deployments. Learning every day.**
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=yessin-rezgui&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views"/>
   <img src="https://img.shields.io/github/followers/yessin-rezgui?label=Followers&style=for-the-badge" alt="Followers"/>
-  <img src="https://img.shields.io/github/stars/yessin-rezgui?label=Stars&style=for-the-badge" alt="Stars"/>
 </p>
+
+<p>
+  <a href="https://github.com/yessin-rezgui">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/yessin-rezgui/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:rez.yessin@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
+
+</td>
+
+<td width="40%" align="center" valign="middle">
+
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="380"/>
+
+<br/>
+
+### 💻 Code • Build • Deploy 🚀
+
+</td>
+</tr>
+</table>
+
+
 
 <p>
   <a href="https://github.com/yessin-rezgui">
