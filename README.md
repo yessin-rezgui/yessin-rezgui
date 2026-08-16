@@ -380,11 +380,7 @@ I enjoy working with architectures that are **scalable, maintainable and product
 
 ---
 
-## ⚡ Fun Fact
 
-> **I turn ☕ coffee into code, ideas into applications, and bugs into learning opportunities. 🚀**
-
----
 
 <div align="center">
 
