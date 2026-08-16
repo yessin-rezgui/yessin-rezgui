@@ -1,36 +1,449 @@
-<h1 align="center">Hi 👋, I'm Yessin Rezgui</h1>
-<h3 align="center">🚀 Full Stack Developer | Angular • Spring Boot • Java • CI/CD • DevOps I’m a Full Stack Developer passionate about building modern, scalable, and production-ready web applications. My main expertise is Angular and Spring Boot, with a strong focus on clean architecture, REST APIs, authentication, microservices, databases, containerization, and CI/CD automation. I’m also continuously developing my skills in DevOps and Cloud Engineering, working with Docker, Kubernetes, GitHub Actions, and cloud technologies.</h3>
+Yes. I checked your current README content, and I would make it **much more HR-focused**: a professional coding GIF at the top, a clear Full Stack + CI/CD identity, fewer random technologies, stronger project section, and clean visual hierarchy. Your current README already contains your Angular/Spring Boot/CI/CD positioning and FabricaErp project, so I kept those as the foundation. 
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=yessin-rezgui&label=Profile%20views&color=0e75b6&style=flat" alt="yessin-rezgui" /> </p>
+Here is a **complete replacement README** you can paste into your GitHub profile:
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=yessin-rezgui" alt="yessin-rezgui" /></a> </p>
+<div align="center">
 
-- 🔭 I’m currently working on [Enterprise Full Stack Applications Building scalable applications using: Angular Spring Boot Java PostgreSQL / MySQL REST APIs WebSockets Docker CI/CD](https://github.com/yessin-rezgui/FabricaErp.git)
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="420">
 
-- 🌱 I’m currently learning **🌱 I'm currently learning ☁️ Cloud & DevOps Engineering AWS Docker Kubernetes GitHub Actions CI/CD Pipelines Linux Nginx Microservices Cloud-native architecture Infrastructure & deployment automation**
+# 👋 Hi, I'm **Yessin Rezgui**
 
-- 👯 I’m looking to collaborate on [Full Stack & Open Source Projects I'm interested in collaborating on projects involving: Angular + Spring Boot Microservices Cloud-native applications DevOps & CI/CD Distributed systems Real-time applications](https://github.com/yessin-rezgui/nova-ecommerce.git)
+### 🚀 Full Stack Developer | Angular • Spring Boot • Java • CI/CD • DevOps
 
-- 👨‍💻 All of my projects are available at [rez-yessin.com](rez-yessin.com)
+**Building scalable applications. Automating deployments. Learning every day.**
 
-- 📝 I regularly write articles on [Software Engineering, Angular, Spring Boot, Microservices, CI/CD, Docker, Kubernetes, DevOps & Cloud Engineering](Software Engineering, Angular, Spring Boot, Microservices, CI/CD, Docker, Kubernetes, DevOps & Cloud Engineering)
-
-- 💬 Ask me about **💻 Full Stack Development Angular TypeScript Java Spring Boot REST APIs Microservices PostgreSQL MySQL MongoDB Docker Git & GitHub CI/CD WebSockets Authentication & Authorization Keycloak Cloud & DevOps**
-
-- 📫 How to reach me **rez.yessin@gmail.com**
-
-- ⚡ Fun fact **I turn ☕ coffee into code and bugs into features. 🚀**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/www.linkedin.com/in/yessin-rezgui-9064a6420" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/yessin-rezgui-9064a6420" height="30" width="40" /></a>
+<p>
+  <img src="https://komarev.com/ghpvc/?username=yessin-rezgui&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views"/>
+  <img src="https://img.shields.io/github/followers/yessin-rezgui?label=Followers&style=for-the-badge" alt="Followers"/>
+  <img src="https://img.shields.io/github/stars/yessin-rezgui?label=Stars&style=for-the-badge" alt="Stars"/>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kafka.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="kafka" width="40" height="40"/> </a> <a href="https://karma-runner.github.io/latest/index.html" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/karma.svg" alt="karma" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+<p>
+  <a href="https://github.com/yessin-rezgui">
+    <img src="https://img.shields.io/badge/GitHub-yessin--rezgui-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://www.linkedin.com/in/yessin-rezgui/">
+    <img src="https://img.shields.io/badge/LinkedIn-Yessin%20Rezgui-0A66C2?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="mailto:rez.yessin@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=yessin-rezgui&show_icons=true&locale=en&layout=compact" alt="yessin-rezgui" /></p>
+</div>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=yessin-rezgui&show_icons=true&locale=en" alt="yessin-rezgui" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=yessin-rezgui&" alt="yessin-rezgui" /></p>
+## 👨‍💻 About Me
+
+I'm a **Full Stack Developer** passionate about designing and building modern, scalable and production-ready web applications.
+
+My core expertise is **Angular + Spring Boot**, with a strong interest in **software architecture, microservices, CI/CD automation, Docker, Kubernetes and Cloud Engineering**.
+
+I enjoy transforming ideas into complete applications — from **UI/UX and REST APIs to databases, authentication, containerization and automated deployment pipelines**.
+
+```text
+Frontend          → Angular • TypeScript • RxJS • HTML • SCSS
+Backend           → Java • Spring Boot • REST APIs • Microservices
+Databases         → PostgreSQL • MySQL • MongoDB • SQL Server
+DevOps            → Docker • GitHub Actions • CI/CD • Linux • Nginx
+Cloud             → AWS • Cloud-Native Architecture
+Architecture      → Clean Architecture • Microservices • Distributed Systems
+```
+
+---
+
+## 🚀 What I Do
+
+<table>
+<tr>
+<td width="50%">
+
+### 💻 Full Stack Development
+
+* Angular applications
+* Spring Boot backends
+* RESTful APIs
+* Authentication & Authorization
+* WebSockets & real-time applications
+* Database design
+* Clean & maintainable architecture
+
+</td>
+
+<td width="50%">
+
+### ⚙️ DevOps & CI/CD
+
+* Docker containerization
+* GitHub Actions
+* Automated testing
+* Build & deployment pipelines
+* Linux
+* Nginx
+* Kubernetes
+* Cloud deployment
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🔥 Currently Working On
+
+### 🏢 Enterprise Full Stack Applications
+
+Building scalable applications using:
+
+**Angular + Spring Boot + Java + PostgreSQL + REST APIs + WebSockets + Docker + CI/CD**
+
+🚀 **Featured Project:**
+[**FabricaErp**](https://github.com/yessin-rezgui/FabricaErp)
+
+---
+
+## 🤝 Looking to Collaborate On
+
+I'm interested in collaborating on:
+
+* 🌐 Full Stack Applications
+* 🅰️ Angular + Spring Boot projects
+* 🧩 Microservices architectures
+* ☁️ Cloud-native applications
+* ⚙️ DevOps & CI/CD projects
+* 🔥 Open Source projects
+* ⚡ Real-time applications
+* 📦 Distributed systems
+
+---
+
+## 🌱 Currently Learning
+
+### ☁️ Cloud & DevOps Engineering
+
+```text
+AWS
+ │
+ ├── Cloud Architecture
+ ├── EC2
+ ├── S3
+ ├── IAM
+ └── Deployment
+       │
+       ▼
+Docker
+       │
+       ▼
+CI/CD
+       │
+       ▼
+GitHub Actions
+       │
+       ▼
+Kubernetes
+       │
+       ▼
+Cloud-Native Applications 🚀
+```
+
+I'm continuously improving my knowledge of:
+
+**AWS • Docker • Kubernetes • GitHub Actions • CI/CD • Linux • Nginx • Microservices • Cloud Architecture**
+
+---
+
+## 💬 Ask Me About
+
+🧑‍💻 **Full Stack Development**
+
+**Angular • TypeScript • Java • Spring Boot • REST APIs • Microservices • PostgreSQL • MySQL • MongoDB**
+
+⚙️ **DevOps**
+
+**Docker • Git • GitHub • GitHub Actions • CI/CD • Linux • Nginx • Kubernetes**
+
+☁️ **Cloud**
+
+**AWS • Cloud-Native Architecture • Deployment • Infrastructure**
+
+---
+
+## 📝 I Regularly Write About
+
+**Software Engineering • Angular • Spring Boot • Java • Microservices • CI/CD • Docker • Kubernetes • DevOps • Cloud Engineering**
+
+---
+
+## 📂 Featured Projects
+
+### 🏥 Doctor Appointment System
+
+**Angular + Spring Boot + MySQL**
+
+A full-stack healthcare platform for managing doctors, patients, appointments and medical records.
+
+**Focus:** Full Stack • REST API • Authentication • Role-Based Access
+
+---
+
+### 🏭 FabricaERP
+
+**Angular + Spring Boot**
+
+Enterprise-oriented full-stack application focused on business management and scalable architecture.
+
+🔗 [View Repository](https://github.com/yessin-rezgui/FabricaErp)
+
+---
+
+### 🍔 Food Delivery Platform
+
+**Angular + Spring Boot + WebSocket**
+
+Real-time food delivery application with multiple actors, order management and real-time notifications.
+
+**Focus:** WebSockets • Real-Time Communication • REST APIs • Role Management
+
+---
+
+### 🎓 Learning Management System
+
+**React + Node.js + PostgreSQL**
+
+Modern e-learning platform with courses, authentication, payments and real-time communication.
+
+**Focus:** Full Stack • Cloud Storage • WebSockets • Payments
+
+---
+
+### 🎫 Distributed Ticketing System
+
+**Microservices + Docker + WebSockets**
+
+Distributed ticketing platform designed to handle seat selection, booking and real-time updates.
+
+**Focus:** Microservices • Distributed Systems • Docker • Real-Time Communication
+
+---
+
+## 🛠️ Technology Stack
+
+### 🎨 Frontend
+
+<p align="left">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angular/angular-original.svg" width="45"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="45"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="45"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="45"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="45"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="45"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" width="45"/>
+</p>
+
+### ☕ Backend
+
+<p align="left">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="45"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" width="45"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" width="45"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original.svg" width="45"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="45"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="45"/>
+</p>
+
+### 🗄️ Databases
+
+<p align="left">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="45"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="45"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="45"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" width="45"/>
+</p>
+
+### ⚙️ DevOps & CI/CD
+
+<p align="left">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="45"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain.svg" width="45"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" width="45"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="45"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" width="45"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="45"/>
+</p>
+
+### ☁️ Cloud & Tools
+
+<p align="left">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="55"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apachekafka/apachekafka-original.svg" width="45"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" width="45"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swagger/swagger-original.svg" width="45"/>
+</p>
+
+---
+
+## 🔄 CI/CD Pipeline
+
+One of my main interests is automating the software delivery lifecycle.
+
+```text
+        👨‍💻 Developer
+             │
+             ▼
+        Git / GitHub
+             │
+             ▼
+      GitHub Actions
+             │
+       ┌─────┴─────┐
+       ▼           ▼
+     Build        Test
+       │           │
+       └─────┬─────┘
+             ▼
+       Docker Build
+             │
+             ▼
+     Container Registry
+             │
+             ▼
+        Deployment
+             │
+       ┌─────┴─────┐
+       ▼           ▼
+     Docker     Kubernetes
+       │           │
+       └─────┬─────┘
+             ▼
+          ☁️ Cloud
+```
+
+---
+
+## 🏗️ Architecture
+
+I enjoy working with architectures that are **scalable, maintainable and production-ready**.
+
+```text
+                    🌐 Angular
+                        │
+                        ▼
+                  API Gateway
+                        │
+          ┌─────────────┼─────────────┐
+          ▼             ▼             ▼
+       Auth          User          Business
+      Service       Service        Services
+          │             │             │
+          └─────────────┼─────────────┘
+                        ▼
+                 Spring Boot
+                        │
+              ┌─────────┴─────────┐
+              ▼                   ▼
+         PostgreSQL            MongoDB
+                        │
+                        ▼
+                     Kafka
+                        │
+                        ▼
+                    Docker
+                        │
+                        ▼
+                  Kubernetes
+                        │
+                        ▼
+                    ☁️ AWS
+```
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=yessin-rezgui&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yessin-rezgui&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
+</p>
+
+<p align="center">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=yessin-rezgui&theme=tokyonight&hide_border=true"/>
+</p>
+
+---
+
+## 🏆 GitHub Achievements
+
+<p align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=yessin-rezgui&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10"/>
+</p>
+
+---
+
+## 📈 My Developer Journey
+
+```text
+       🎓 Computer Science
+               │
+               ▼
+       🌐 Frontend Development
+               │
+               ▼
+       💻 Full Stack Developer
+               │
+               ▼
+       ☕ Spring Boot & Java
+               │
+               ▼
+       🧩 Microservices
+               │
+               ▼
+       🐳 Docker & CI/CD
+               │
+               ▼
+       ☸️ Kubernetes
+               │
+               ▼
+       ☁️ Cloud Engineering
+               │
+               ▼
+       🚀 Full Stack + DevOps Engineer
+```
+
+---
+
+## 📫 Let's Connect
+
+<p align="center">
+
+<a href="https://www.linkedin.com/in/yessin-rezgui/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="mailto:rez.yessin@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://rez-yessin.com">
+<img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=google-chrome&logoColor=white"/>
+</a>
+
+</p>
+
+---
+
+## ⚡ Fun Fact
+
+> **I turn ☕ coffee into code, ideas into applications, and bugs into learning opportunities. 🚀**
+
+---
+
+<div align="center">
+
+### 🚀 Build • Automate • Deploy • Learn
+
+**Thanks for visiting my profile!**
+
+⭐ Feel free to explore my repositories and connect with me.
+
+</div>
